@@ -1,0 +1,146 @@
+:root {
+  --bgColor: #333;
+  --tColor: #f1f1f1;
+  --pColor: #d77eaa;
+  --flagPColor: #f5a9b8;
+  --flagBColor: #5bcefa;
+}
+
+body {
+  background-color: var(--bgColor);
+  color: var(--tColor);
+  font-family: Karla;
+}
+
+body section h2 {
+  text-align: center;
+  font-size: 45px;
+}
+
+body #backBtn {
+  background-color: transparent;
+  color: var(--tColor);
+  border: solid var(--tColor) 2px;
+  border-radius: 15px;
+  padding: 0 1rem;
+  height: 3rem;
+  margin: 2rem;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+body #backBtn:hover {
+  transform: scale(1.1);
+  transition: 0.2s;
+  border: solid var(--pColor) 3px;
+  color: var(--pColor);
+}
+
+body .sectionBtn {
+  display: grid;
+  grid-template-columns: repeat(7, 5rem);
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+body .sectionBtn button {
+  height: 5rem;
+  width: 5rem;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+body .sectionBtn button:hover {
+  background-color: var(--pColor) !important;
+  transform: scale(1.1);
+  transition: 0.2s;
+}
+
+.hide {
+  visibility: hidden;
+}
+
+body div {
+  background-color: #161616af;
+  width: 50%;
+  margin: 0 auto;
+  min-height: 25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  border-radius: 15px;
+  margin-top: 3rem;
+}
+
+body div h2 {
+  text-align: center;
+  padding: 1rem;
+}
+
+body div input {
+  width: 45%;
+  height: 2rem;
+  border-radius: 15px;
+  background-color: #161616af;
+  color: var(--tColor);
+  border: solid var(--tColor) 2px;
+  padding: 0 1rem;
+}
+
+body div button {
+  width: 25%;
+  height: 1.8rem;
+  border-radius: 15px;
+  background-color: transparent;
+  color: var(--tColor);
+  border: solid var(--tColor) 2px;
+}
+
+body div button:hover {
+  transform: scale(1.1);
+  transition: 0.2s;
+  border: solid var(--pColor) 3px;
+  color: var(--pColor);
+}
+
+body div p {
+  width: 90%;
+  text-align: center;
+}
+
+body div ul li {
+  list-style: none;
+}
+
+body div ul li div {
+  width: 25rem;
+}
+
+body div ul li div img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  border-radius: 5px;
+}
+
+body div ol {
+  margin: 1rem auto;
+  width: 50%;
+}
+
+body .sectionBtn button:nth-child(1),
+:nth-child(8),
+:nth-child(7),
+:nth-child(14) {
+  background-color: var(--flagBColor);
+}
+
+body .sectionBtn button:nth-child(2),
+:nth-child(9),
+:nth-child(6),
+:nth-child(13) {
+  background-color: var(--flagPColor);
+}
